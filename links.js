@@ -1,6 +1,6 @@
 // ضع رابط كل حساب بين علامتي الاقتباس. اترك الفاضي فاضي وسيختفي من الموقع.
 window.ZIN={
-  location:"",                 // مدينتك مثل: "Baghdad" (فاضي = يختفي)
+  location:"iraqi",                 // مدينتك مثل: "Baghdad" (فاضي = يختفي)
   links:{
     discord:"my user zin_.in",                // مثال: "https://discord.gg/xxxxxx"
     youtube:"https://youtube.com/@pja_club?si=EsYUXOayvIHa2OVu",                // مثال: "https://youtube.com/@name"
